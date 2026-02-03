@@ -1,0 +1,170 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+  font-family: "Lora";
+}
+
+*:not(.fa-solid):not(.fa):not(.e-icons){
+    font-family: "Lora";
+}
+body {
+  margin-bottom: 60px;
+/* set as light yellow the bg of create category */
+  background-color : lightgoldenrodyellow;
+/*set as black the color of the font*/
+  color: black;
+}
+
+/*Make all the letters bigger*/
+.e-bigger {
+    font-size: x-large;
+}
+
+.main-content {
+    margin-left: 290px;
+}
+
+/*BreadCrumb*/
+.e-breadcrumb a, .e-breadcrumb a;hover {
+    text-decoration: none !important;
+    color: inherit !important;
+}
+
+/*Button*/
+.btn:focus, .btn:active{
+    outline: none !important;
+    box-shadow: none;
+}
+
+/*Hyperlink*/
+.no-a-decoration, .no-a-decoration:hover{
+    text-decoration:none;
+    color:inherit;
+}
+
+/*Grid*/
+.e-grid-columns {
+    border: 0;
+    border-radius: 5px;
+}
+
+/*Menu*/
+#menu {
+    margin-top: 70px;
+    width: 100% !important;
+    background-color: inherit;
+    overflow: hidden;
+}
+
+    #menu .e-menu-item:not(.e-separator) {
+        height: 50px;
+        border-radius: 4px;
+    }
+
+    #menu .e-menu-item {
+        box-sizing: border-box;
+    }
+
+        #menu .e-menu-item a {
+            width: 100%;
+            color: black;
+            font-weight: 300;
+            padding: 7px 5px;
+            box-sizing: border-box;
+        }
+
+    #menu .e-anchor-wrap {
+        display: inline-block;
+    }
+
+    #menu .e-menu-item .e-anchor-wrap span.e-menu-icon {
+        color: rgb(171, 163, 152);
+    }
+
+
+/*Navbar*/
+nav.navbar {
+    margin-top: 70px;
+    background-color: #ffbdbd;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    padding: 15px;
+    width: 100%;
+}
+
+/*Radio Button Group*/
+.e-btn-group.custom-rbt-group {
+    width: 100%;
+}
+    .e-btn-group.custom-rbt-group .e-btn {
+        width: 50%;
+    }
+
+/* Default Button */
+.custom-rbt-group label.e-btn {
+    border: 2px solid #000;
+    background-color: #ff4785; 
+    color: black;
+}
+
+/* Darker Color for Selected Button */
+.e-btn-group.custom-rbt-group input:checked + label.e-btn {
+    background-color: #ff4785;
+    color: white;
+    border: 2px solid black;
+}
+
+.SideBar {
+    margin-top: 70px;
+    background-color: #ffbdbd;
+    border-right: 1px dashed rgba(75, 82, 85, 0, 24);
+    padding: 10px 20px;
+}
+
+/*Widget*/
+.widget {
+    border-radius: 1rem;
+    background-color: #ffbdbd;
+}
+
+    .widget.summary > div:first-child {
+        background-color: #de1052;
+        padding: 1rem;
+        border-top-left-radius: 1rem;
+        border-bottom-left-radius: 1rem;
+    }
+    
+        .widet.summary > div:first-child i {
+            font-weight: bold;
+        }
+
+    .widget.income > div:first-child {
+        color: #016e15;
+    }  
+    
+    .widget.expense > div:first-child {
+        color: #600009;
+    }
+    
+    .widget.balance > div:first-child {
+        color: #19387f;
+    }
+
+    .widget.chart {
+        padding: 5px;
+    }
